@@ -85,7 +85,7 @@
   function openExplorer() {
     if (tx?.txid) {
       // Testnet explorer URL
-      window.open(`https://testnet.zcashblockexplorer.com/transactions/${tx.txid}`, "_blank");
+      window.open(`https://testnet.zecblock.com/tx/${tx.txid}`, "_blank");
     }
   }
 
